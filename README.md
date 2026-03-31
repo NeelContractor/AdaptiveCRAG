@@ -125,7 +125,7 @@ TAVILY_API_KEY=your_api_key_here
 
 ---
 
-## ▶️ Running the App
+## Running the App
 
 ```bash
 streamlit run frontend.py
@@ -133,7 +133,7 @@ streamlit run frontend.py
 
 ---
 
-## 🧪 Usage
+## Usage
 
 1. Upload PDFs from sidebar
 2. Click **"Build Index"**
@@ -146,9 +146,9 @@ streamlit run frontend.py
 
 ---
 
-## 🧠 Core Concepts
+## Core Concepts
 
-### 🔹 CRAG vs RAG
+### CRAG vs RAG
 
 | Feature                     | RAG | CRAG (This Project) |
 | --------------------------- | --- | ------------------- |
@@ -159,7 +159,7 @@ streamlit run frontend.py
 
 ---
 
-### 🔹 Threshold Logic
+### Threshold Logic
 
 ```python
 UPPER_TH = 0.7
